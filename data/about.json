@@ -1,0 +1,34 @@
+{
+ "region": "전남 영광군 백수읍",
+ "nameEn": "Youngsan Seon Studies University",
+ "added": "2026-12-11",
+ "rank": 123,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "HONAM",
+   "campus": "호남대학교",
+   "km": 35.1
+  },
+  {
+   "code": "KWU",
+   "campus": "광주여자대학교",
+   "km": 37.0
+  },
+  {
+   "code": "GIST",
+   "campus": "광주과학기술원",
+   "km": 38.0
+  },
+  {
+   "code": "NAMBU",
+   "campus": "남부대학교",
+   "km": 38.5
+  },
+  {
+   "code": "CHODANG",
+   "campus": "초당대학교",
+   "km": 38.9
+  }
+ ]
+}
